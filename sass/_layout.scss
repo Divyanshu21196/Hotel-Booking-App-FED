@@ -1,0 +1,51 @@
+html {
+    font-size: 62.5%; // 1rem = 10px for easy scaling
+    box-sizing: border-box;
+}
+
+*, *::before, *::after {
+    box-sizing: inherit;
+}
+
+body {
+    font-family: 'Open Sans', Arial, sans-serif;
+    font-size: 1.6rem; // 16px
+    font-weight: 400;
+    color: var(--text-black, #222);
+    background: #f7f7f7;
+    line-height: 1.6;
+    letter-spacing: 0.01em;
+}
+
+.container {
+    max-width: 120rem;
+    margin: 8rem auto;
+    background-color: rgb(239, 241, 243);
+    box-shadow:var(--shadow-dark);
+    min-height: 50rem;
+
+}
+
+.header{ 
+    height: 7rem;
+    background-color: var(--text-white);
+    border-bottom: var(--text-gray) 0.1rem;
+    display: flex;
+    justify-content: space-between;
+}
+
+
+
+.content {
+    display: flex;
+}
+
+.sidebar {
+    background-color: aqua;
+    flex:0 0 18%;
+}
+
+.hotel-view {
+    background-color: var(--text-white);
+    flex:1;
+}
